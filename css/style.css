@@ -20,7 +20,7 @@ body {
   background:
     radial-gradient(circle at 12% 0%, rgba(124, 251, 76, 0.14), transparent 32rem),
     radial-gradient(circle at 86% 14%, rgba(90, 215, 255, 0.1), transparent 28rem),
-    linear-gradient(180deg, #05060A 0%, #070911 42%, #05060A 100%);
+    #05060A;
   color: var(--text);
   line-height: 1.5;
   overflow-x: hidden;
@@ -244,7 +244,8 @@ p {
 .hero {
   position: relative;
   padding-top: 142px;
-  padding-bottom: 110px;
+  padding-bottom: 86px;
+  overflow: hidden;
 }
 
 .hero::after {
@@ -430,13 +431,41 @@ p {
    WHY / FEATURES
 ------------------------------------------------------------ */
 .why {
-  padding: 100px 0;
+  padding: 78px 0 88px;
   position: relative;
+  isolation: isolate;
+  overflow: hidden;
+}
+
+.why::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background:
+    radial-gradient(circle at 16% 80%, rgba(124, 251, 76, 0.13), transparent 28rem),
+    radial-gradient(circle at 88% 28%, rgba(90, 215, 255, 0.07), transparent 24rem),
+    linear-gradient(180deg, rgba(5, 6, 10, 0) 0%, rgba(11, 13, 20, 0.82) 42%, rgba(5, 6, 10, 0.94) 100%);
+}
+
+.why::after {
+  content: "PERFORMANCE";
+  position: absolute;
+  left: 50%;
+  top: 22px;
+  z-index: -1;
+  color: rgba(255, 255, 255, 0.025);
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: clamp(4rem, 12vw, 10rem);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  transform: translateX(-50%);
+  white-space: nowrap;
 }
 
 .section-header {
   text-align: center;
-  margin-bottom: 3rem;
+  margin-bottom: 2.35rem;
 }
 
 .section-subtitle {
@@ -452,16 +481,17 @@ p {
 }
 
 .why-grid {
-  margin-top: 2rem;
+  margin-top: 1.5rem;
   display: grid;
-  gap: 2rem;
+  gap: 1.35rem;
   grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
 }
 
 .feature-card {
+  min-height: 190px;
   background:
-    linear-gradient(145deg, rgba(255, 255, 255, 0.075), rgba(255, 255, 255, 0.035)),
-    rgba(11, 13, 20, 0.76);
+    linear-gradient(145deg, rgba(255, 255, 255, 0.09), rgba(255, 255, 255, 0.035)),
+    rgba(11, 13, 20, 0.88);
   padding: 2rem;
   border-radius: var(--radius);
   border: 1px solid var(--line);
@@ -487,13 +517,26 @@ p {
    CLASSES
 ------------------------------------------------------------ */
 .classes {
-  padding: 100px 0;
+  position: relative;
+  padding: 82px 0;
+  isolation: isolate;
+  overflow: hidden;
+}
+
+.classes::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background:
+    linear-gradient(180deg, rgba(5, 6, 10, 0.96), rgba(5, 6, 10, 0.86)),
+    radial-gradient(circle at 76% 18%, rgba(124, 251, 76, 0.09), transparent 26rem);
 }
 
 .classes-grid {
   display: grid;
-  gap: 2rem;
-  margin-top: 2rem;
+  gap: 1.35rem;
+  margin-top: 1.5rem;
   grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
 }
 
@@ -544,7 +587,36 @@ p {
    TRAINERS
 ------------------------------------------------------------ */
 .trainers {
-  padding: 100px 0;
+  position: relative;
+  padding: 82px 0 88px;
+  isolation: isolate;
+  overflow: hidden;
+}
+
+.trainers::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background:
+    radial-gradient(circle at 10% 88%, rgba(124, 251, 76, 0.12), transparent 26rem),
+    radial-gradient(circle at 88% 74%, rgba(90, 215, 255, 0.09), transparent 27rem),
+    linear-gradient(180deg, rgba(5, 6, 10, 0.96) 0%, rgba(8, 10, 16, 0.94) 46%, rgba(5, 6, 10, 0.96) 100%);
+}
+
+.trainers::after {
+  content: "COACHES";
+  position: absolute;
+  left: 50%;
+  top: 18px;
+  z-index: -1;
+  color: rgba(255, 255, 255, 0.025);
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: clamp(4rem, 13vw, 11rem);
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  transform: translateX(-50%);
+  white-space: nowrap;
 }
 
 .trainer-avatar {
@@ -569,14 +641,16 @@ p {
 
 
 .trainers-grid {
-  margin-top: 2rem;
+  margin-top: 1.65rem;
   display: grid;
-  gap: 2rem;
+  gap: 1.35rem;
   grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
 }
 
 .trainer-card {
-  background-color: rgba(11, 13, 20, 0.78);
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.055), rgba(255, 255, 255, 0.025)),
+    rgba(11, 13, 20, 0.88);
   padding: 1rem;
   text-align: left;
   border-radius: var(--radius);
@@ -602,13 +676,25 @@ p {
    PRICING
 ------------------------------------------------------------ */
 .pricing {
-  padding: 100px 0;
+  position: relative;
+  padding: 82px 0;
+  isolation: isolate;
+  overflow: hidden;
+}
+
+.pricing::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background:
+    linear-gradient(180deg, rgba(5, 6, 10, 0.96), rgba(11, 13, 20, 0.86), rgba(5, 6, 10, 0.96));
 }
 
 .pricing-grid {
-  margin-top: 2rem;
+  margin-top: 1.5rem;
   display: grid;
-  gap: 2rem;
+  gap: 1.35rem;
   grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
 }
 
@@ -664,7 +750,7 @@ p {
    CONTACT
 ------------------------------------------------------------ */
 .contact {
-  padding: 100px 0;
+  padding: 82px 0;
 }
 
 .contact-inner {
