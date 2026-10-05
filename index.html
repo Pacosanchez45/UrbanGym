@@ -1,285 +1,191 @@
 <!doctype html>
 <html lang="es">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>UrbanGym Pro — Gimnasio Premium</title>
-
-  <!-- Google Fonts -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="UrbanGym Pro: fuerza, rendimiento y recuperación en un club de entrenamiento urbano.">
+  <title>UrbanGym Pro — Entrena con intención</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-
-  <!-- Main CSS -->
-  <link rel="stylesheet" href="css/style.css?v=20260611-spacing" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600&family=Oswald:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=20261005">
 </head>
 <body>
-  <!-- Header -->
-  <header class="site-header">
-    <div class="container header-inner">
-      <div class="logo">
-        <a href="#hero" class="logo-link">
-          <span class="logo-mark">UG</span>
-          <span class="logo-text">UrbanGym<span class="logo-accent">Pro</span></span>
-        </a>
-      </div>
+  <a class="skip-link" href="#main" data-i18n="skip">Saltar al contenido</a>
 
-      <nav class="main-nav">
-        <a href="#classes">Clases</a>
-        <a href="#trainers">Entrenadores</a>
-        <a href="#pricing">Precios</a>
-        <a href="#contact">Contacto</a>
-      </nav>
-
-      <div class="header-cta">
-        <a href="#pricing" class="btn btn-primary">Únete ahora</a>
-      </div>
-      
-      <div class="lang-switch">
-        <button id="switch-lang" class="btn-lang">EN</button>
-      </div>
+  <header class="site-header" data-header>
+    <a class="brand" href="#top" aria-label="UrbanGym Pro, inicio">
+      <svg viewBox="0 0 44 44" aria-hidden="true"><path d="M8 10v14c0 8 4.8 12 14 12s14-4 14-12V10M14 10v14c0 4.2 2.3 6 8 6s8-1.8 8-6V10"/></svg>
+      <span>URBAN<span>GYM</span></span>
+    </a>
+    <nav class="desktop-nav" aria-label="Navegación principal">
+      <a href="#programas" data-i18n="navPrograms">Programas</a>
+      <a href="#agenda" data-i18n="navSchedule">Agenda</a>
+      <a href="#equipo" data-i18n="navTeam">Equipo</a>
+      <a href="#membresias" data-i18n="navMemberships">Membresías</a>
+    </nav>
+    <div class="header-actions">
+      <button class="language-button" type="button" data-language aria-label="Cambiar idioma">EN</button>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="mobile-menu" data-menu-button>
+        <span></span><span></span><span class="sr-only" data-i18n="menu">Menú</span>
+      </button>
+      <button class="header-trial" type="button" data-open-trial data-i18n="trial">Prueba el club</button>
     </div>
-
+    <nav class="mobile-menu" id="mobile-menu" aria-label="Navegación móvil" data-mobile-menu>
+      <a href="#programas" data-i18n="navPrograms">Programas</a>
+      <a href="#agenda" data-i18n="navSchedule">Agenda</a>
+      <a href="#equipo" data-i18n="navTeam">Equipo</a>
+      <a href="#membresias" data-i18n="navMemberships">Membresías</a>
+      <button type="button" data-open-trial data-i18n="trial">Prueba el club</button>
+    </nav>
   </header>
 
-  <!-- Hero -->
-  <main>
-    <section id="hero" class="hero">
-      <div class="container hero-inner">
-        <div class="hero-content">
-          <p class="hero-kicker">Gimnasio premium · Centro urbano</p>
-          <h1>Entrena más duro. <span class="highlight">Vive más fuerte.</span></h1>
-          <p class="hero-subtitle">
-            UrbanGym Pro te ofrece entrenamiento de alto nivel, coaches expertos y equipamiento de última generación
-            en un espacio urbano diseñado para llevarte al máximo.
-          </p>
-          <div class="hero-badges" aria-label="Ventajas destacadas">
-            <span>Evaluación inicial</span>
-            <span>Clases ilimitadas</span>
-            <span>Coaches certificados</span>
-          </div>
-          <div class="hero-actions">
-            <a href="#pricing" class="btn btn-primary">Consigue tu pase</a>
-            <a href="#classes" class="btn btn-ghost">Ver clases</a>
-          </div>
-
-          <div class="hero-meta">
-            <div class="hero-meta-item">
-              <span class="hero-meta-label">Horario</span>
-              <span class="hero-meta-value">06:00 – 23:00</span>
-            </div>
-            <div class="hero-meta-item">
-              <span class="hero-meta-label">Ubicación</span>
-              <span class="hero-meta-value">Distrito Urbano · Centro Ciudad</span>
-            </div>
+  <main id="main">
+    <section class="hero" id="top" data-hero>
+      <div class="hero-photo" aria-hidden="true"><img src="img/hero-performance.webp" alt=""></div>
+      <div class="hero-shade" aria-hidden="true"></div>
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow reveal" data-i18n="heroEyebrow">Málaga · Entrenamiento de rendimiento</p>
+          <h1 aria-label="Construye una fuerza que se note">
+            <span class="title-line"><span data-i18n="heroLine1">CONSTRUYE</span></span>
+            <span class="title-line outline"><span data-i18n="heroLine2">UNA FUERZA</span></span>
+            <span class="title-line"><span data-i18n="heroLine3">QUE SE NOTE.</span></span>
+          </h1>
+          <div class="hero-bottom reveal">
+            <p data-i18n="heroText">Entrenamiento exigente, seguimiento real y un espacio diseñado para avanzar. Sin postureo. Sin rutinas vacías.</p>
+            <button class="text-cta" type="button" data-open-trial><span data-i18n="heroCta">Reserva una sesión</span><svg viewBox="0 0 20 12" aria-hidden="true"><path d="M1 6h17M13 1l5 5-5 5"/></svg></button>
           </div>
         </div>
+        <aside class="hero-status reveal" aria-label="Estado del club">
+          <span class="status-dot"></span>
+          <p data-i18n="openNow">Abierto hoy</p>
+          <strong>06:00—23:00</strong>
+          <span data-i18n="location">Distrito Centro · Málaga</span>
+        </aside>
+      </div>
+      <div class="hero-index" aria-hidden="true"><span>01</span><span>SCROLL</span></div>
+    </section>
 
-        <div class="hero-media">
-          <div class="hero-visual">
-            <img src="img/trainer4.jpg" alt="Clase funcional en UrbanGym Pro">
-            <div class="hero-card">
-              <p class="hero-card-label">Próxima clase</p>
-              <h3>HIIT Fuerza</h3>
-              <p class="hero-card-time">Hoy · 19:30</p>
-              <p class="hero-card-trainer">con Alex Rivera</p>
-              <button class="btn btn-secondary hero-card-btn">Reservar plaza</button>
-            </div>
-            <div class="hero-score" aria-label="Valoración media">
-              <span class="score-value">4.9</span>
-              <span>Valoración media<br>de socios activos</span>
-            </div>
-          </div>
+    <section class="manifesto section-pad" id="experiencia">
+      <div class="section-label reveal"><span>01</span><p data-i18n="manifestoLabel">El club</p></div>
+      <div class="manifesto-layout">
+        <h2 class="display-copy reveal" data-i18n="manifestoTitle">NO VIENES A OCUPAR UNA MÁQUINA. VIENES A CAMBIAR TU RENDIMIENTO.</h2>
+        <div class="manifesto-copy reveal">
+          <p data-i18n="manifestoText">UrbanGym combina programación, coaching y recuperación en un mismo sistema. Cada sesión tiene una intención y cada bloque, una progresión medible.</p>
+          <dl>
+            <div><dt>1:8</dt><dd data-i18n="ratio">Ratio máximo por coach</dd></div>
+            <div><dt>42</dt><dd data-i18n="sessions">Sesiones semanales</dd></div>
+            <div><dt>4.9</dt><dd data-i18n="rating">Valoración de socios</dd></div>
+          </dl>
         </div>
+      </div>
+      <div class="marquee" aria-hidden="true"><div>FUERZA · MOTOR · BOXEO · MOVILIDAD · FUERZA · MOTOR · BOXEO · MOVILIDAD ·</div></div>
+    </section>
+
+    <section class="programs section-pad" id="programas">
+      <div class="section-label reveal"><span>02</span><p data-i18n="programsLabel">Programas</p></div>
+      <div class="section-heading reveal">
+        <h2 data-i18n="programsTitle">ELIGE TU RETO.</h2>
+        <p data-i18n="programsText">Cuatro formas de entrenar. Una progresión común: moverte mejor, rendir más y sostenerlo en el tiempo.</p>
+      </div>
+      <div class="program-tabs" role="tablist" aria-label="Programas de entrenamiento">
+        <button role="tab" aria-selected="true" aria-controls="program-panel" data-program="strength"><span>01</span><b>STRENGTH LAB</b></button>
+        <button role="tab" aria-selected="false" aria-controls="program-panel" data-program="engine"><span>02</span><b>ENGINE ROOM</b></button>
+        <button role="tab" aria-selected="false" aria-controls="program-panel" data-program="fight"><span>03</span><b>FIGHT CLUB</b></button>
+        <button role="tab" aria-selected="false" aria-controls="program-panel" data-program="restore"><span>04</span><b>RESET / MOBILITY</b></button>
+      </div>
+      <article class="program-panel reveal" id="program-panel" tabindex="0">
+        <div class="program-media"><img src="img/hero-performance.webp" alt="Entrenamiento de fuerza en UrbanGym" data-program-image></div>
+        <div class="program-detail">
+          <p class="eyebrow" data-program-kicker>FUERZA / TÉCNICA / PROGRESIÓN</p>
+          <h3 data-program-title>STRENGTH LAB</h3>
+          <p data-program-description>Domina los patrones básicos, desarrolla fuerza útil y progresa con un plan que adapta volumen e intensidad a tu nivel.</p>
+          <ul data-program-list><li>60 minutos</li><li>Máximo 8 personas</li><li>Todos los niveles</li></ul>
+          <button class="text-cta" type="button" data-open-trial><span data-i18n="bookClass">Reservar clase</span><svg viewBox="0 0 20 12" aria-hidden="true"><path d="M1 6h17M13 1l5 5-5 5"/></svg></button>
+        </div>
+      </article>
+    </section>
+
+    <section class="schedule section-pad" id="agenda">
+      <div class="section-label reveal"><span>03</span><p data-i18n="scheduleLabel">Agenda</p></div>
+      <div class="section-heading reveal">
+        <h2 data-i18n="scheduleTitle">TU SEMANA, EN MOVIMIENTO.</h2>
+        <p data-i18n="scheduleText">Explora las próximas sesiones y encuentra el momento que encaja contigo.</p>
+      </div>
+      <div class="day-tabs" role="tablist" aria-label="Días de la agenda">
+        <button role="tab" aria-selected="true" data-day="monday" data-i18n="monday">LUN 05</button>
+        <button role="tab" aria-selected="false" data-day="tuesday" data-i18n="tuesday">MAR 06</button>
+        <button role="tab" aria-selected="false" data-day="wednesday" data-i18n="wednesday">MIÉ 07</button>
+      </div>
+      <div class="schedule-list" data-schedule-list aria-live="polite"></div>
+    </section>
+
+    <section class="atmosphere" aria-label="Entrenamiento en UrbanGym">
+      <div class="atmosphere-image reveal"><img src="img/class-performance.webp" alt="Clase de entrenamiento funcional en UrbanGym"></div>
+      <p class="atmosphere-quote reveal" data-i18n="atmosphereQuote">NO BUSCAMOS QUE ACABES AGOTADO. BUSCAMOS QUE VUELVAS MÁS CAPAZ.</p>
+      <span class="vertical-caption" data-i18n="methodCaption">MÉTODO / CONSTANCIA / RESULTADO</span>
+    </section>
+
+    <section class="team section-pad" id="equipo">
+      <div class="section-label reveal"><span>04</span><p data-i18n="teamLabel">Coaches</p></div>
+      <div class="section-heading reveal">
+        <h2 data-i18n="teamTitle">ENTRENA CON CRITERIO.</h2>
+        <p data-i18n="teamText">Un equipo que observa, corrige y adapta. La técnica y el progreso están por encima del ego.</p>
+      </div>
+      <div class="team-grid">
+        <article class="coach reveal"><div><img src="img/coach-alex.webp" alt="Alex Rivera, entrenador de fuerza"></div><span>01</span><h3>ALEX RIVERA</h3><p data-i18n="coach1">Fuerza & rendimiento</p></article>
+        <article class="coach reveal"><div><img src="img/coach-emma.webp" alt="Emma Torres, entrenadora de acondicionamiento"></div><span>02</span><h3>EMMA TORRES</h3><p data-i18n="coach2">HIIT & acondicionamiento</p></article>
+        <article class="coach reveal"><div><img src="img/coach-mike.webp" alt="Mike Chen, entrenador de boxeo"></div><span>03</span><h3>MIKE CHEN</h3><p data-i18n="coach3">Boxeo & motor</p></article>
       </div>
     </section>
 
-    <!-- Why UrbanGym -->
-    <section id="why" class="why">
-      <div class="container">
-        <header class="section-header">
-          <p class="section-kicker">Por qué UrbanGym Pro</p>
-          <h2>Diseñado para elevar tu entrenamiento.</h2>
-          <p class="section-subtitle">
-            Instalaciones premium, entrenadores de élite y una experiencia pensada para ti.
-          </p>
-        </header>
-
-        <div class="why-grid">
-          <article class="feature-card">
-            <h3>Entrenadores élite</h3>
-            <p>Profesionales certificados con experiencia real en fuerza, acondicionamiento y rendimiento.</p>
-          </article>
-          <article class="feature-card">
-            <h3>Equipamiento avanzado</h3>
-            <p>Plataformas, racks, assault bikes y todo lo necesario para superar tus límites.</p>
-          </article>
-          <article class="feature-card">
-            <h3>Programación inteligente</h3>
-            <p>Bloques periodizados, seguimiento de progreso y rutinas sin estancamientos.</p>
-          </article>
-          <article class="feature-card">
-            <h3>Ambiente urbano</h3>
-            <p>Diseño industrial, música seleccionada y luces que potencian cada sesión.</p>
-          </article>
-        </div>
+    <section class="memberships section-pad" id="membresias">
+      <div class="section-label reveal"><span>05</span><p data-i18n="membershipLabel">Membresías</p></div>
+      <div class="membership-head reveal">
+        <div><h2 data-i18n="membershipTitle">ENTRA. ENTRENA. EVOLUCIONA.</h2><p data-i18n="membershipText">Sin permanencia. Empieza con una sesión de valoración y elige el ritmo que puedes sostener.</p></div>
+        <div class="billing-switch" role="group" aria-label="Periodicidad del precio"><button aria-pressed="true" data-billing="monthly" data-i18n="monthly">Mensual</button><button aria-pressed="false" data-billing="annual" data-i18n="annual">Anual −15%</button></div>
+      </div>
+      <div class="plans">
+        <article class="plan reveal"><span>01</span><h3>BASE</h3><p class="plan-price"><b data-price="39">39€</b><small data-i18n="perMonth">/ mes</small></p><ul><li data-i18n="base1">Acceso en horario valle</li><li data-i18n="base2">2 clases por semana</li><li data-i18n="base3">App de seguimiento</li></ul><button type="button" data-open-trial data-i18n="choose">Elegir plan</button></article>
+        <article class="plan featured reveal"><p class="plan-tag" data-i18n="recommended">RECOMENDADO</p><span>02</span><h3>PRO</h3><p class="plan-price"><b data-price="59">59€</b><small data-i18n="perMonth">/ mes</small></p><ul><li data-i18n="pro1">Acceso completo</li><li data-i18n="pro2">Clases ilimitadas</li><li data-i18n="pro3">Revisión cada 8 semanas</li></ul><button type="button" data-open-trial data-i18n="choose">Elegir plan</button></article>
+        <article class="plan reveal"><span>03</span><h3>ELITE</h3><p class="plan-price"><b data-price="89">89€</b><small data-i18n="perMonth">/ mes</small></p><ul><li data-i18n="elite1">Todo lo incluido en Pro</li><li data-i18n="elite2">2 sesiones personales</li><li data-i18n="elite3">Reserva prioritaria</li></ul><button type="button" data-open-trial data-i18n="choose">Elegir plan</button></article>
       </div>
     </section>
 
-    <!-- Classes -->
-    <section id="classes" class="classes">
-      <div class="container">
-        <header class="section-header">
-          <p class="section-kicker">Clases</p>
-          <h2>Encuentra tu estilo de entrenamiento.</h2>
-        </header>
-
-        <div class="classes-grid">
-          <article class="class-card">
-            <h3>Strength Lab</h3>
-            <p>Sesiones centradas en halterofilia y fuerza técnica.</p>
-            <span class="class-tag">Intermedio</span>
-          </article>
-          <article class="class-card">
-            <h3>Urban HIIT</h3>
-            <p>Intervalos de alta intensidad para quemar grasa y mejorar tu resistencia.</p>
-            <span class="class-tag">Todos los niveles</span>
-          </article>
-          <article class="class-card">
-            <h3>Boxeo & Conditioning</h3>
-            <p>Técnica, saco y drills combinados con fuerza y cardio.</p>
-            <span class="class-tag">Todos los niveles</span>
-          </article>
-          <article class="class-card">
-            <h3>Mobility Flow</h3>
-            <p>Recupera movilidad, mejora tu rango y reduce molestias.</p>
-            <span class="class-tag">Recuperación</span>
-          </article>
-        </div>
-      </div>
+    <section class="recovery">
+      <div class="recovery-media reveal"><img src="img/recovery-space.webp" alt="Zona de movilidad y recuperación de UrbanGym"></div>
+      <div class="recovery-copy reveal"><p class="eyebrow" data-i18n="recoveryEyebrow">RECUPERACIÓN / MOVILIDAD</p><h2 data-i18n="recoveryTitle">PROGRESAR TAMBIÉN ES SABER PARAR.</h2><p data-i18n="recoveryText">Movilidad guiada, descarga y trabajo regenerativo para que el siguiente entrenamiento empiece mejor que el anterior.</p></div>
     </section>
 
-    <!-- Trainers -->
-    <section id="trainers" class="trainers">
-      <div class="container">
-        <header class="section-header">
-          <p class="section-kicker">Entrenadores</p>
-          <h2>Conoce a tu equipo.</h2>
-        </header>
-
-        <div class="trainers-grid">
-          <article class="trainer-card">
-            <img src="img/trainer1.jpg" alt="Alex Rivera" class="trainer-photo">
-            <h3>Alex Rivera</h3>
-            <p class="trainer-role">Head Coach · Fuerza & Rendimiento</p>
-          </article>
-
-          <article class="trainer-card">
-            <img src="img/trainer2.jpg" alt="Emma Torres" class="trainer-photo">
-            <h3>Emma Torres</h3>
-            <p class="trainer-role">Acondicionamiento · Especialista HIIT</p>
-          </article>
-          <article class="trainer-card">
-            <img src="img/trainer3.png" alt="Mike Chen" class="trainer-photo">
-            <h3>Mike Chen</h3>
-            <p class="trainer-role">Boxeo · Conditioning de combate</p>
-          </article>
-          <article class="trainer-card">
-            <img src="img/trainer4.jpg" alt="Sophia Vega" class="trainer-photo">
-            <h3>Sophia Vega</h3>
-            <p class="trainer-role">Movilidad & Recuperación</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Pricing -->
-    <section id="pricing" class="pricing">
-      <div class="container">
-        <header class="section-header">
-          <p class="section-kicker">Membresías</p>
-          <h2>Elige tu nivel de acceso.</h2>
-        </header>
-
-        <div class="pricing-grid">
-          <article class="price-card">
-            <h3>Básico</h3>
-            <p class="price-value">39€<span>/mes</span></p>
-            <ul class="price-features">
-              <li>Acceso al gym · horas valle</li>
-              <li>2 clases / semana</li>
-              <li>Taquillas</li>
-            </ul>
-            <button class="btn btn-ghost">Elegir Básico</button>
-          </article>
-
-          <article class="price-card price-card-featured">
-            <p class="plan-badge">Más elegido</p>
-            <h3>Pro</h3>
-            <p class="price-value">59€<span>/mes</span></p>
-            <ul class="price-features">
-              <li>Acceso total</li>
-              <li>Clases ilimitadas</li>
-              <li>Evaluación inicial</li>
-              <li>Revisión cada 8 semanas</li>
-            </ul>
-            <button class="btn btn-primary">Elegir Pro</button>
-          </article>
-
-          <article class="price-card">
-            <h3>Elite</h3>
-            <p class="price-value">89€<span>/mes</span></p>
-            <ul class="price-features">
-              <li>Todo lo del plan Pro</li>
-              <li>2 sesiones personales / mes</li>
-              <li>Reserva prioritaria</li>
-            </ul>
-            <button class="btn btn-ghost">Elegir Elite</button>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Contact -->
-    <section id="contact" class="contact">
-      <div class="container contact-inner">
-        <div class="contact-text">
-          <h2>¿Listo para tu siguiente nivel?</h2>
-          <p>
-            Déjanos tu email y te enviaremos nuestras ofertas, horarios y un pase gratis para tu primera sesión.
-          </p>
-          <div class="contact-points">
-            <span>Respuesta en 24h</span>
-            <span>Primera sesión gratuita</span>
-          </div>
-        </div>
-        <form class="contact-form">
-          <div class="form-row">
-            <input type="email" placeholder="Tu correo electrónico" required>
-            <button type="submit" class="btn btn-primary">Recibir pase</button>
-          </div>
-          <p class="form-helper">Sin spam. Solo entrenamiento.</p>
-        </form>
-      </div>
+    <section class="final-cta section-pad" id="contacto">
+      <p class="eyebrow reveal" data-i18n="finalEyebrow">TU PRIMERA SESIÓN EMPIEZA AQUÍ</p>
+      <h2 class="reveal" data-i18n="finalTitle">VEN A ENTRENAR.<br>DECIDE DESPUÉS.</h2>
+      <button class="final-button reveal" type="button" data-open-trial><span data-i18n="finalCta">Reservar sesión gratuita</span><svg viewBox="0 0 20 12" aria-hidden="true"><path d="M1 6h17M13 1l5 5-5 5"/></svg></button>
     </section>
   </main>
 
-  <!-- Footer -->
   <footer class="site-footer">
-    <div class="container footer-inner">
-      <p>© 2025 UrbanGym Pro. Todos los derechos reservados.</p>
-      <div class="footer-links">
-        <a href="#">Privacidad</a>
-        <a href="#">Términos</a>
-        <a href="#">Instagram</a>
-      </div>
-    </div>
+    <a class="brand footer-brand" href="#top"><span>URBAN<span>GYM</span></span></a>
+    <p data-i18n="footerText">Rendimiento, comunidad y entrenamiento con intención.</p>
+    <div><a href="#programas" data-i18n="navPrograms">Programas</a><a href="#equipo" data-i18n="navTeam">Equipo</a><a href="#membresias" data-i18n="navMemberships">Membresías</a></div>
+    <p>© 2026 URBANGYM PRO</p>
+    <a class="portfolio-link" href="https://www.uiverse.es" data-i18n="portfolio">Volver al portfolio</a>
   </footer>
 
-  <a href="#pricing" class="floating-cta">
-    <span class="floating-cta-label">Únete</span>
-  </a>
+  <dialog class="trial-dialog" data-trial-dialog>
+    <button class="dialog-close" type="button" data-close-trial aria-label="Cerrar">×</button>
+    <p class="eyebrow" data-i18n="dialogEyebrow">PRIMERA SESIÓN</p>
+    <h2 data-i18n="dialogTitle">CUÉNTANOS CÓMO QUIERES ENTRENAR.</h2>
+    <form data-trial-form>
+      <label><span data-i18n="name">Nombre</span><input name="name" required autocomplete="name"></label>
+      <label><span data-i18n="email">Email</span><input name="email" type="email" required autocomplete="email"></label>
+      <label><span data-i18n="goal">Objetivo principal</span><select name="goal" required><option value="" data-i18n="selectGoal">Selecciona una opción</option><option data-i18n="goalStrength">Ganar fuerza</option><option data-i18n="goalConditioning">Mejorar resistencia</option><option data-i18n="goalMobility">Moverme mejor</option><option data-i18n="goalOther">Otro objetivo</option></select></label>
+      <button type="submit" data-i18n="sendRequest">Solicitar sesión</button>
+      <p class="form-status" data-form-status aria-live="polite"></p>
+    </form>
+  </dialog>
 
-  <script src="js/app.js"></script>
+  <script src="js/app.js?v=20261005"></script>
 </body>
 </html>
